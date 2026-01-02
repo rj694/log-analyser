@@ -1,0 +1,46 @@
+Jan 15 08:00:01 webserver sshd[10001]: Accepted password for admin from 192.0.2.10 port 52341 ssh2
+Jan 15 08:15:22 webserver sshd[10002]: Accepted publickey for deploy from 192.0.2.10 port 52342 ssh2
+Jan 15 08:30:45 webserver sudo[10003]: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/systemctl restart nginx
+Jan 15 09:00:00 webserver sshd[10004]: Accepted password for jsmith from 192.0.2.20 port 44100 ssh2
+Jan 15 09:05:12 webserver sshd[10005]: Failed password for jsmith from 192.0.2.20 port 44101 ssh2
+Jan 15 09:05:15 webserver sshd[10006]: Accepted password for jsmith from 192.0.2.20 port 44102 ssh2
+Jan 15 10:00:00 webserver sshd[11001]: Failed password for admin from 198.51.100.50 port 33001 ssh2
+Jan 15 10:00:02 webserver sshd[11002]: Failed password for admin from 198.51.100.50 port 33002 ssh2
+Jan 15 10:00:04 webserver sshd[11003]: Failed password for admin from 198.51.100.50 port 33003 ssh2
+Jan 15 10:00:06 webserver sshd[11004]: Failed password for admin from 198.51.100.50 port 33004 ssh2
+Jan 15 10:00:08 webserver sshd[11005]: Failed password for admin from 198.51.100.50 port 33005 ssh2
+Jan 15 10:00:10 webserver sshd[11006]: Failed password for admin from 198.51.100.50 port 33006 ssh2
+Jan 15 10:00:12 webserver sshd[11007]: Failed password for admin from 198.51.100.50 port 33007 ssh2
+Jan 15 10:00:14 webserver sshd[11008]: Failed password for admin from 198.51.100.50 port 33008 ssh2
+Jan 15 10:00:16 webserver sshd[11009]: Failed password for admin from 198.51.100.50 port 33009 ssh2
+Jan 15 10:00:18 webserver sshd[11010]: Failed password for admin from 198.51.100.50 port 33010 ssh2
+Jan 15 10:00:20 webserver sshd[11011]: Failed password for admin from 198.51.100.50 port 33011 ssh2
+Jan 15 10:00:22 webserver sshd[11012]: Failed password for admin from 198.51.100.50 port 33012 ssh2
+Jan 15 10:00:24 webserver sshd[11013]: Failed password for admin from 198.51.100.50 port 33013 ssh2
+Jan 15 10:00:26 webserver sshd[11014]: Failed password for admin from 198.51.100.50 port 33014 ssh2
+Jan 15 10:00:28 webserver sshd[11015]: Failed password for admin from 198.51.100.50 port 33015 ssh2
+Jan 15 10:00:30 webserver sshd[11016]: Failed password for admin from 198.51.100.50 port 33016 ssh2
+Jan 15 10:00:32 webserver sshd[11017]: Failed password for admin from 198.51.100.50 port 33017 ssh2
+Jan 15 10:00:34 webserver sshd[11018]: Failed password for admin from 198.51.100.50 port 33018 ssh2
+Jan 15 10:00:36 webserver sshd[11019]: Failed password for admin from 198.51.100.50 port 33019 ssh2
+Jan 15 10:00:38 webserver sshd[11020]: Failed password for admin from 198.51.100.50 port 33020 ssh2
+Jan 15 11:30:00 webserver sshd[12001]: Failed password for root from 203.0.113.100 port 55001 ssh2
+Jan 15 11:30:02 webserver sshd[12002]: Failed password for root from 203.0.113.100 port 55002 ssh2
+Jan 15 11:30:04 webserver sshd[12003]: Failed password for root from 203.0.113.100 port 55003 ssh2
+Jan 15 11:30:06 webserver sshd[12004]: Failed password for root from 203.0.113.100 port 55004 ssh2
+Jan 15 11:30:08 webserver sshd[12005]: Failed password for root from 203.0.113.100 port 55005 ssh2
+Jan 15 11:30:10 webserver sshd[12006]: Failed password for root from 203.0.113.100 port 55006 ssh2
+Jan 15 11:30:12 webserver sshd[12007]: Accepted password for root from 203.0.113.100 port 55007 ssh2
+Jan 15 12:00:00 webserver sshd[13001]: Failed password for invalid user test from 198.51.100.200 port 44001 ssh2
+Jan 15 12:00:05 webserver sshd[13002]: Failed password for invalid user guest from 198.51.100.200 port 44002 ssh2
+Jan 15 12:00:10 webserver sshd[13003]: Failed password for invalid user user from 198.51.100.200 port 44003 ssh2
+Jan 15 12:00:15 webserver sshd[13004]: Failed password for invalid user administrator from 198.51.100.200 port 44004 ssh2
+Jan 15 12:00:20 webserver sshd[13005]: Failed password for invalid user oracle from 198.51.100.200 port 44005 ssh2
+Jan 15 12:00:25 webserver sshd[13006]: Failed password for invalid user mysql from 198.51.100.200 port 44006 ssh2
+Jan 15 12:00:30 webserver sshd[13007]: Failed password for invalid user postgres from 198.51.100.200 port 44007 ssh2
+Jan 15 13:00:00 webserver sudo[14001]: admin : TTY=pts/1 ; PWD=/var/log ; USER=root ; COMMAND=/bin/cat auth.log
+Jan 15 13:30:00 webserver sudo[14002]: jsmith : user NOT in sudoers ; TTY=pts/2 ; PWD=/home/jsmith ; USER=root ; COMMAND=/bin/bash
+Jan 15 14:00:00 webserver su[15001]: pam_unix(su:auth): authentication failure; logname=jsmith uid=1001 euid=0 tty=/dev/pts/2 ruser=jsmith rhost= user=root
+Jan 15 14:30:00 webserver sshd[16001]: Accepted password for deploy from 192.0.2.10 port 52500 ssh2
+Jan 15 15:00:00 webserver sudo[16002]: deploy : TTY=pts/3 ; PWD=/var/www ; USER=root ; COMMAND=/bin/systemctl restart app
+Jan 15 16:00:00 webserver sshd[17001]: Accepted password for admin from 192.0.2.10 port 52600 ssh2

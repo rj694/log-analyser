@@ -1,0 +1,23 @@
+Jan 15 06:00:01 dbserver sshd[5001]: Accepted publickey for admin from 192.0.2.10 port 41001 ssh2
+Jan 15 06:30:00 dbserver sudo[5002]: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/systemctl status postgresql
+Jan 15 07:00:00 dbserver sshd[5003]: Accepted password for backup from 192.0.2.15 port 41100 ssh2
+Jan 15 07:05:00 dbserver sudo[5004]: backup : TTY=pts/1 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/pg_dump production
+Jan 15 08:00:00 dbserver sshd[5005]: Accepted publickey for deploy from 192.0.2.20 port 41200 ssh2
+Jan 15 08:30:00 dbserver sshd[5006]: Accepted password for admin from 192.0.2.10 port 41300 ssh2
+Jan 15 09:00:00 dbserver sudo[5007]: admin : TTY=pts/2 ; PWD=/var/log ; USER=root ; COMMAND=/bin/tail -f syslog
+Jan 15 09:30:00 dbserver sshd[5008]: Failed password for admin from 192.0.2.10 port 41400 ssh2
+Jan 15 09:30:05 dbserver sshd[5009]: Accepted password for admin from 192.0.2.10 port 41401 ssh2
+Jan 15 10:00:00 dbserver sshd[5010]: Accepted publickey for monitor from 192.0.2.25 port 41500 ssh2
+Jan 15 10:30:00 dbserver sshd[5011]: Accepted password for deploy from 192.0.2.20 port 41600 ssh2
+Jan 15 11:00:00 dbserver sudo[5012]: deploy : TTY=pts/3 ; PWD=/var/www ; USER=root ; COMMAND=/bin/systemctl restart app
+Jan 15 11:30:00 dbserver sshd[5013]: Accepted publickey for admin from 192.0.2.10 port 41700 ssh2
+Jan 15 12:00:00 dbserver sudo[5014]: admin : TTY=pts/4 ; PWD=/etc ; USER=root ; COMMAND=/bin/vim postgresql.conf
+Jan 15 12:30:00 dbserver sshd[5015]: Accepted password for backup from 192.0.2.15 port 41800 ssh2
+Jan 15 13:00:00 dbserver sudo[5016]: backup : TTY=pts/5 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/pg_dump staging
+Jan 15 13:30:00 dbserver sshd[5017]: Accepted publickey for monitor from 192.0.2.25 port 41900 ssh2
+Jan 15 14:00:00 dbserver sshd[5018]: Accepted password for admin from 192.0.2.10 port 42000 ssh2
+Jan 15 14:30:00 dbserver sudo[5019]: admin : TTY=pts/6 ; PWD=/var/log/postgresql ; USER=root ; COMMAND=/bin/cat postgresql.log
+Jan 15 15:00:00 dbserver sshd[5020]: Accepted publickey for deploy from 192.0.2.20 port 42100 ssh2
+Jan 15 15:30:00 dbserver sudo[5021]: deploy : TTY=pts/7 ; PWD=/var/www ; USER=root ; COMMAND=/bin/systemctl status app
+Jan 15 16:00:00 dbserver sshd[5022]: Accepted password for admin from 192.0.2.10 port 42200 ssh2
+Jan 15 16:30:00 dbserver sudo[5023]: admin : TTY=pts/8 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/shutdown -r +5
